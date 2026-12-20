@@ -1,0 +1,168 @@
+{
+  "config": {
+    "data_dir": "data",
+    "out_dir": "models\\training data",
+    "data_mode": "all",
+    "models": [
+      "small_mlp",
+      "medium_mlp",
+      "deep_mlp"
+    ],
+    "epochs": 50,
+    "batch_size": 64,
+    "patience": 8,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "feature_dropout": 0.1,
+    "seed": 42
+  },
+  "device": "cpu",
+  "classes": [
+    "High",
+    "Medium",
+    "Low"
+  ],
+  "models": [
+    {
+      "model": "deep_mlp",
+      "hidden_dims": [
+        256,
+        128,
+        64
+      ],
+      "dropouts": [
+        0.35,
+        0.3,
+        0.25
+      ],
+      "params": 51203,
+      "mean_best_val_loss": 0.7519462160766125,
+      "mean_best_train_loss": 0.2888806632438904,
+      "avg_best_epoch": 8.6,
+      "lovo_accuracy": 0.7594207668257363,
+      "macro_precision": 0.7505203598942979,
+      "macro_recall": 0.741274887743744,
+      "macro_f1": 0.7437546006621361,
+      "high_precision": 0.7750540735400144,
+      "high_recall": 0.8754071661237784,
+      "high_f1": 0.8221797323135756,
+      "medium_precision": 0.817032967032967,
+      "medium_recall": 0.7214944201843765,
+      "medium_f1": 0.7662973460448338,
+      "low_precision": 0.6594740391099123,
+      "low_recall": 0.6269230769230769,
+      "low_f1": 0.6427867236279987,
+      "elapsed_sec": 295.66,
+      "confusion_matrix": [
+        [
+          2150,
+          234,
+          72
+        ],
+        [
+          141,
+          1487,
+          433
+        ],
+        [
+          483,
+          99,
+          978
+        ]
+      ]
+    },
+    {
+      "model": "small_mlp",
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "dropouts": [
+        0.2,
+        0.2
+      ],
+      "params": 4611,
+      "mean_best_val_loss": 0.7389651589095593,
+      "mean_best_train_loss": 0.31080037760917234,
+      "avg_best_epoch": 9.2,
+      "lovo_accuracy": 0.7567878887609018,
+      "macro_precision": 0.7455718883317198,
+      "macro_recall": 0.7376238660550852,
+      "macro_f1": 0.7401878973591033,
+      "high_precision": 0.7788426096572061,
+      "high_recall": 0.8603420195439739,
+      "high_f1": 0.8175662603985296,
+      "medium_precision": 0.7904956566172713,
+      "medium_recall": 0.7506065016982048,
+      "medium_f1": 0.7700348432055749,
+      "low_precision": 0.6673773987206824,
+      "low_recall": 0.6019230769230769,
+      "low_f1": 0.6329625884732053,
+      "elapsed_sec": 427.73,
+      "confusion_matrix": [
+        [
+          2113,
+          272,
+          71
+        ],
+        [
+          117,
+          1547,
+          397
+        ],
+        [
+          483,
+          138,
+          939
+        ]
+      ]
+    },
+    {
+      "model": "medium_mlp",
+      "hidden_dims": [
+        128,
+        64
+      ],
+      "dropouts": [
+        0.25,
+        0.25
+      ],
+      "params": 13315,
+      "mean_best_val_loss": 0.7524611659348011,
+      "mean_best_train_loss": 0.28805955628936797,
+      "avg_best_epoch": 10.2,
+      "lovo_accuracy": 0.7475728155339806,
+      "macro_precision": 0.7383520154718873,
+      "macro_recall": 0.7296069976385895,
+      "macro_f1": 0.7324826279369404,
+      "high_precision": 0.7646193453475543,
+      "high_recall": 0.8464983713355049,
+      "high_f1": 0.8034782608695652,
+      "medium_precision": 0.776134625191229,
+      "medium_recall": 0.7384764677341097,
+      "medium_f1": 0.7568373943311785,
+      "low_precision": 0.6743020758768791,
+      "low_recall": 0.6038461538461538,
+      "low_f1": 0.6371322286100778,
+      "elapsed_sec": 163.48,
+      "confusion_matrix": [
+        [
+          2079,
+          305,
+          72
+        ],
+        [
+          156,
+          1522,
+          383
+        ],
+        [
+          484,
+          134,
+          942
+        ]
+      ]
+    }
+  ],
+  "recommended_winner": "deep_mlp"
+}

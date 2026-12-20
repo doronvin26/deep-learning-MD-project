@@ -1,0 +1,13 @@
+{
+  "config": {
+    "alpha": 0.03,
+    "seed": 42
+  },
+  "counts": {
+    "original": { "High": 2456, "Medium": 2061, "Low": 1560, "Total": 6077 },
+    "mirrored": { "High": 2456, "Medium": 2061, "Low": 1560, "Total": 6077 },
+    "noisy": { "High": 4912, "Medium": 4122, "Low": 3120, "Total": 12154 },
+    "balanced_noisy": { "High": 0, "Medium": 1580, "Low": 3584, "Total": 5164 },
+    "total_combined": { "High": 9824, "Medium": 9824, "Low": 9824, "Total": 29472 }
+  }
+}

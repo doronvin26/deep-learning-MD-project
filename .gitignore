@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local OS / shortcut files
+protect1.lnk
+.DS_Store
+Thumbs.db
